@@ -1,0 +1,353 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+     font-family: "Mulish", sans-serif
+}
+img{
+    max-width: 100%;
+}
+header{
+    background-color: #101010;
+}
+nav {
+    background-color: #101010;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 30px;
+    align-items: center;
+}
+h1{
+    margin-left: 50px;
+    margin-top: 340px;
+    color: white;
+}
+.wer{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 15px;
+}
+.wer-de{
+    display: flex;
+    gap: 25px;
+    margin-top: 15px;
+}
+.wer-fd{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.har, .har-s{
+    width: 56px;
+    height: 56px;
+    border-radius: 100px;
+    background-color: rgba(20, 20, 20, 0.945);
+    flex-shrink: 0;
+}
+.bas{
+    position: relative;
+    left: 15px;
+    top: 15px;
+}
+.vse{
+    position: relative;
+    left: 15px;
+    top: 15px;
+}
+main{
+    background-color: #101010;
+    min-height: 100vh;
+}
+.nax{
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.wqa{
+    display: flex;
+    gap: 30px;
+    margin-right: 50px;
+    margin-left: 50px;
+    margin-top: 5px;
+}
+.wqa img{
+    flex-shrink: 0;
+}
+.xaw{
+    display: flex;
+    background-image: url(./assets/BackgroundImages.png);
+    background-size: cover;
+    background-position: center;
+    width: 1340px;
+    height: 250px;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-radius: 14px;
+    margin-left: 50px;
+}
+.ler{
+    background-color: #101010;
+    margin-top: 130px;
+}
+footer{
+    background: #000;
+    padding-top: 40px;
+}
+
+.a{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 50px 40px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.a > div{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.logo-footer img{
+    width: 60px;
+}
+
+.logo-footer p{
+    color: white;
+    margin-top: 10px;
+}
+
+.a h4{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.a p{
+    color: #838383;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-social{
+    display: flex;
+    flex-direction: column;
+}
+
+.social{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.social img{
+    width: 44px;
+    height: 44px;
+}
+
+footer hr{
+    border: none;
+    border-top: 1px solid #2b2b2b;
+}
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 30px;
+}
+
+.footer-links p,
+.footer-bottom p{
+    color: #838383;
+    font-size: 15px;
+}
+
+.har-menu{
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.har-menu svg{
+    position: static;
+}
+
+@media (max-width: 1024px){
+    .xaw{
+        width: calc(100% - 60px);
+        margin-left: 30px;
+        margin-right: 30px;
+        height: auto;
+        min-height: 220px;
+        flex-wrap: wrap;
+        padding: 30px;
+        gap: 20px;
+    }
+    .nax, .wqa{
+        margin-left: 30px;
+        margin-right: 30px;
+    }
+    h1{
+        margin-left: 30px;
+    }
+}
+
+/* ==========================================================
+   МОБИЛЬНАЯ ВЕРСИЯ (до 768px)
+   ========================================================== */
+@media (max-width: 768px){
+    nav{
+        padding: 16px 20px;
+    }
+    .wer h2{
+        font-size: 18px;
+    }
+    .wer img{
+        width: 20px;
+        height: 20px;
+    }
+
+    /* Скрываем десктопные ссылки на мобильной версии */
+    .wer-de{
+        display: none;
+    }
+
+    /* В шапке на мобильной версии остаются только поиск и иконка меню */
+    .har-internet,
+    .har-s{
+        display: none;
+    }
+    .har-menu{
+        display: flex;
+    }
+    .har{
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .bas{
+        position: static;
+        width: 18px;
+    }
+    .har-menu svg{
+        width: 18px;
+        height: auto;
+    }
+
+    h1{
+        font-size: 28px !important;
+        margin-left: 20px;
+        margin-top: 120px;
+    }
+
+    .nax{
+        margin-left: 20px;
+        padding-top: 40px !important;
+    }
+    .nax h2{
+        font-size: 18px !important;
+    }
+    .nax img{
+        width: 18px;
+    }
+
+    /* Карточки превращаем в горизонтальную прокрутку.
+       Задаём высоту, а не ширину — так у каждой картинки
+       сохраняются её собственные пропорции и лента не "ломается" */
+    .wqa{
+        margin-left: 20px;
+        margin-right: 0;
+        gap: 14px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-right: 20px;
+        padding-bottom: 8px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+    .wqa::-webkit-scrollbar{
+        display: none;
+    }
+    .wqa img{
+        max-width: none;
+        width: auto;
+        height: 130px;
+        flex-shrink: 0;
+    }
+
+    .ler{
+        margin-top: 60px;
+    }
+    .xaw{
+        flex-direction: column;
+        align-items: flex-start;
+        width: calc(100% - 40px);
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+        padding: 24px;
+        gap: 20px;
+        background-position: right center;
+    }
+    .vas h2{
+        font-size: 24px !important;
+    }
+    .vas p{
+        font-size: 14px !important;
+    }
+    .cas{
+        display: flex;
+        gap: 10px;
+    }
+    .cas img{
+        height: 44px;
+        width: auto;
+    }
+
+    /* Футер в одну колонку */
+    .a{
+        flex-direction: column;
+        padding: 0 20px 30px;
+        gap: 24px;
+    }
+    .footer-bottom{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        gap: 14px;
+    }
+    .footer-links{
+        gap: 20px;
+    }
+}
+
+/* ==========================================================
+   МАЛЫЕ ЭКРАНЫ (до 480px)
+   ========================================================== */
+@media (max-width: 480px){
+    .wqa img{
+        height: 105px;
+    }
+    h1{
+        font-size: 24px !important;
+    }
+    .xaw{
+        padding: 18px;
+    }
+}
